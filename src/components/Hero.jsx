@@ -9,10 +9,10 @@ export default function Hero() {
         I am a{" "}
         <ReactTyped
           strings={[  
-            "<span class='text-style'>Full Stack Developer</span>",
-            "<span class='text-style'>React,Django Expert</span>",
-            "<span class='text-style'>REST API Specialist</span>",
-            "<span class='text-style'>Creative UI/UX Builder</span>",
+            "<span class='text-style'>Backend Developer</span>",
+            "<span class='text-style'>ML Engineer</span>",
+            "<span class='text-style'>Cloud Enthusiast</span>",
+            "<span class='text-style'>Python Developer</span>",
             "<span class='text-style'>Problem Solver</span>"
           ]}
           typeSpeed={50}
