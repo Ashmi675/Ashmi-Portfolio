@@ -49,7 +49,7 @@ function App() {
         <Home />
       </section>
 
-      <section id="about" class="about-section">
+      <section id="about" className="about-section">
           <h2>About Me?</h2>
           <p>Curiosity fuels the learning, technology drives the journey. 
             Focused on building intelligent software, exploring AI, 
