@@ -1,11 +1,16 @@
 import React from "react";
 import Hero from "./components/Hero";
-import myImage from "./ashmi.jpg";
-import { SiHtml5, SiCss3, SiReact, SiYoutube, SiPython, SiSqlite } from 'react-icons/si';
-import { SiDjango, SiJavascript, SiPostman, SiFlask, SiAwslambda } from 'react-icons/si';
-import { SiYoutubekids, SiGithub, SiFastapi  } from 'react-icons/si';
-import myVideo from "./atithi.ai.mp4";
-import Video3 from "./mini_quiz.mp4";
+import myImage from "./ashmi-image.jpeg";
+import { SiHtml5, SiCss3, SiReact, SiPython, SiSqlite } from 'react-icons/si';
+import { SiJavascript, SiPostman, SiFlask} from 'react-icons/si';
+import {SiFastapi} from 'react-icons/si';
+import { RiRobot2Fill,RiTeamFill } from "react-icons/ri";
+import { LuDatabaseZap } from "react-icons/lu";     
+import { TbHexagon3D } from "react-icons/tb";       
+import { FaRobot } from "react-icons/fa";          
+import { MdHub } from "react-icons/md";            
+import myVideo from "./astra-rag-video.mp4";
+import Video3 from "./viani-video.mp4";
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import MailOutlineIcon from '@mui/icons-material/MailOutline';
@@ -46,7 +51,9 @@ function App() {
 
       <section id="about" class="about-section">
           <h2>About Me?</h2>
-          <p>Half Human, Half Python script. I dream in APIs and Cloud Commands.</p>
+          <p>Curiosity fuels the learning, technology drives the journey. 
+            Focused on building intelligent software, exploring AI, 
+            and creating solutions that deliver real-world value.</p>
           <div className="About-container">
           <div className="Technology-container">
             <h2>Technologies</h2>
@@ -64,6 +71,10 @@ function App() {
                 <p>JavaScript</p>
               </div>
               <div className="tech-element">
+                <SiReact size={50} color="#61DAFB" />
+                <p>React</p>
+              </div>
+              <div className="tech-element">
                 <SiPython size={50} color="#61DAFB" />
                 <p>Python</p>
               </div>
@@ -73,7 +84,15 @@ function App() {
               </div>
               <div className="tech-element">
                 <SiPostman size={50} color="#FF6C37" />
-                <p>REST Api</p>
+                <p>REST API</p>
+              </div>
+              <div className="tech-element">
+                <LuDatabaseZap size={50} color="#F7DF1E" />
+                <p>RAG</p>
+              </div>
+              <div className="tech-element">
+                <RiRobot2Fill size={50} color="#ff37afef" />
+                <p>LLMs</p>
               </div>
             </div>
           </div>
@@ -81,20 +100,28 @@ function App() {
             <h2>Frameworks</h2>
             <div className="tech-list-container">
               <div className="tech-element">
-                <SiFlask size={50} color="#563d7c" />
-                <p>Flask</p>
+                <RiTeamFill size={50} color="#9a6cdf" />
+                <p>CrewAI</p>
               </div>
               <div className="tech-element">
-                <SiAwslambda size={50} color="#38b2ac" />
-                <p>AWS</p>
+                <TbHexagon3D size={50} color="#e35d48" />
+                <p>PydanticAI</p>
+              </div>
+              <div className="tech-element">
+                <FaRobot size={50} color="#62b569" />
+                <p>OpenAI Agent SDK</p>
+              </div>
+              <div className="tech-element">
+                <MdHub size={50} color="#d12a38" />
+                <p>MCP</p>
+              </div>
+              <div className="tech-element">
+                <SiFlask size={50} color="#38b2ac" />
+                <p>Flask</p>
               </div>
               <div className="tech-element">
                 <SiFastapi size={50} color="#1b1ba9ff" />
                 <p>FastAPI</p>
-              </div>
-              <div className="tech-element">
-                <SiGithub size={50} color="#1b1ba9ff" />
-                <p>GitHub</p>
               </div>
             </div>
           </div>
@@ -106,13 +133,12 @@ function App() {
           <div className="project-container">
               <video className="project-video" src={myVideo} autoPlay loop muted></video>
               <div className="project-content">
-                <h3>Atithi.ai — AR/VR-Based Tourism Platform</h3>
-                <p>At Atithi.ai, I worked on creating an immersive tourism 
-                  experience using AR/VR and AI integration. I contributed 
-                  to building the backend architecture with Python and implemented 
-                  AI-driven personalization for user recommendations. 
-                  The goal was to make exploring destinations more interactive, 
-                  accessible, and tech-powered through seamless cloud deployment and smart automation.
+                <h3>AstraRAG – A RAG-based chatbot</h3>
+                <p>A RAG-based chatbot that allows 
+                  users to upload documents and ask natural 
+                  language questions. It retrieves relevant information 
+                  from the provided documents and generates accurate, 
+                  context-aware responses using retrieval-augmented generation.
                 </p>
               </div>
           </div>
@@ -133,14 +159,11 @@ function App() {
           <div className="project-container">
             <video className="project-video2" src={Video3} autoPlay loop muted></video>
             <div className="project-content">
-                <h3>Mini Quiz Web App </h3>
-                <p>Developed a dynamic quiz web application 
-                  using Flask where users can take timed quizzes, 
-                  view instant results, and track their scores. 
-                  The app features real-time question rendering, 
-                  database integration for user responses, and a clean, 
-                  interactive UI. Focused on enhancing logic handling, API integration, 
-                  and backend performance.
+                <h3>Viani – An AI-powered skin anomaly detection platform</h3>
+                <p>AI-powered skin anomaly detection platform that analyzes 
+                  user-uploaded skin images along with textual symptoms to 
+                  identify potential skin conditions and provide preliminary 
+                  insights using multimodal AI models.
                 </p>
               </div>
           </div>
@@ -151,7 +174,7 @@ function App() {
           <div className="contact-container">
             {/* Top Line */}
             <p className="contact-intro">
-              &lt;Open for opportunities, collabs, or just to talk tech — let’s make something great together./&gt;
+              &lt;Open for opportunities, collabs, or just to talk tech - let’s make something great together./&gt;
             </p>
 
             {/* Middle Row */}

@@ -10,8 +10,7 @@ export default function Hero() {
         <ReactTyped
           strings={[  
             "<span class='text-style'>Backend Developer</span>",
-            "<span class='text-style'>ML Engineer</span>",
-            "<span class='text-style'>Cloud Enthusiast</span>",
+            "<span class='text-style'>AI Engineer</span>",
             "<span class='text-style'>Python Developer</span>",
             "<span class='text-style'>Problem Solver</span>"
           ]}
