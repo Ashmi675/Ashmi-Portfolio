@@ -6,13 +6,13 @@ export default function Hero() {
   return (
     <div className="box-container">
       <h1 className="text-container">
-        I am a{" "}
+        I am{" "}
         <ReactTyped
           strings={[  
-            "<span class='text-style'>Backend Developer</span>",
-            "<span class='text-style'>AI Engineer</span>",
-            "<span class='text-style'>Python Developer</span>",
-            "<span class='text-style'>Problem Solver</span>"
+            "<span class='text-style'>A Backend Developer</span>",
+            "<span class='text-style'>An AI Engineer</span>",
+            "<span class='text-style'>A Python Developer</span>",
+            "<span class='text-style'>A Problem Solver</span>"
           ]}
           typeSpeed={50}
           backSpeed={30}
