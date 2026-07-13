@@ -20,7 +20,7 @@ const Home = () => {
   return (
     <>
     <div className="profile-container">
-      <img src={myImage} alt="My image" className="profile-pic" />
+      <img src={myImage} alt="Profile" className="profile-pic" />
     </div>
     <div className="hero-container">
       <h1>Hi, I am <span className="hero-title">Ashmi Singh</span></h1>
